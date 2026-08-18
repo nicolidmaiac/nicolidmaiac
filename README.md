@@ -23,7 +23,7 @@
 
 ###
 
-<p data-importer="text" align="left">Olá, meu nome é Nicoli e estou cursando meu primeiro ano de Informática para Internet. Aqui compartilharei minha evolução e meus projetos!</p>
+<p data-importer="text" align="left">Olá, meu nome é Nicoli e estou cursando meu primeiro ano de Informática para Internet. Meu objetivo é evoluir como desenvolvedora, construir projetos cada vez melhores e, futuramente, me especializar na área!</p>
 
 ###
 
