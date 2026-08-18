@@ -47,12 +47,5 @@
 
 ###
 
-<h3 data-importer="text" align="left">My Stats :</h3>
 
-###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/nicolidmaiac/nicolidmaiac/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=false&disable_animations=false&theme=rose_pine&locale=pt-br&hide_border=false&order=1" height="250" alt="stats graph"  />
-</div>
-
-###
